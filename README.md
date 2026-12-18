@@ -1,5 +1,7 @@
 # MiniSocial — React.js Portfolio Project
 
+**Live Demo:** [minisocial-react.vercel.app](https://minisocial-react.vercel.app)
+
 A modern, beginner-friendly social media web app built with **React.js**, **Vite**, **React Router v6**, and **plain CSS**. Data is persisted locally in `localStorage` and loaded through a simulated async API (`setTimeout`) to demonstrate realistic loading and error states without a backend.
 
 ---
@@ -19,11 +21,11 @@ A modern, beginner-friendly social media web app built with **React.js**, **Vite
 
 ## Screenshots
 
-> _Replace these placeholders with screenshots from your running app._
 
-- **Home Feed (Light & Dark Mode)**: `<!-- Add screenshot: docs/home-feed.png -->`
-- **User Profile Page**: `<!-- Add screenshot: docs/profile-page.png -->`
-- **Post Details & Delete Modal**: `<!-- Add screenshot: docs/post-details.png -->`
+- **Home Feed (Light & Dark Mode)**: ``
+
+- **User Profile Page**: ``
+- **Post Details & Delete Modal**: ``
 
 ---
 

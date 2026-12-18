@@ -1,0 +1,17 @@
+.about-card h2 {
+  margin-bottom: 10px;
+}
+
+.about-card p {
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+}
+
+.about-list {
+  padding-left: 20px;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}

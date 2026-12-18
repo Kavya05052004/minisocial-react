@@ -1,0 +1,16 @@
+.not-found-card {
+  text-align: center;
+  padding: 48px 20px;
+}
+
+.not-found-code {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.not-found-card p {
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}

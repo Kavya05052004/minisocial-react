@@ -1,0 +1,128 @@
+.post-card {
+  margin-bottom: 16px;
+}
+
+.post-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.post-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.post-author-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.post-author-link {
+  font-weight: 700;
+  font-size: 0.98rem;
+  word-break: break-word;
+}
+
+.post-author-link:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.post-timestamp {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.post-owner-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.post-body-link {
+  display: block;
+  margin-bottom: 14px;
+}
+
+.post-body-text {
+  font-size: 1rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.post-edit-form {
+  margin-bottom: 14px;
+}
+
+.post-edit-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.post-actions-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-color);
+}
+
+.like-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-muted);
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.like-btn:hover {
+  background-color: var(--bg-hover);
+}
+
+.like-btn.liked {
+  background-color: var(--danger-soft);
+  border-color: rgba(239, 68, 68, 0.35);
+  color: var(--like-red);
+}
+
+.heart-icon {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.like-btn.liked .heart-icon {
+  animation: heartPop 0.25s ease;
+}
+
+@keyframes heartPop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+  100% { transform: scale(1); }
+}
+
+.view-post-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.view-post-link:hover {
+  text-decoration: underline;
+}

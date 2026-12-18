@@ -1,0 +1,32 @@
+.welcome-hero {
+  margin-bottom: 20px;
+  border-left: 4px solid var(--primary);
+}
+
+.welcome-hero h1 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.welcome-hero p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+}
+
+.welcome-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.home-error-card {
+  text-align: center;
+  padding: 28px 16px;
+}
+
+.home-error-card p {
+  color: var(--danger);
+  margin-bottom: 12px;
+}

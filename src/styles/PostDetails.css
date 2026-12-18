@@ -1,0 +1,13 @@
+.post-details-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.post-details-back:hover {
+  text-decoration: underline;
+}

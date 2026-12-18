@@ -1,0 +1,15 @@
+.error-boundary {
+  max-width: 520px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.error-boundary h2 {
+  margin-bottom: 8px;
+  color: var(--danger);
+}
+
+.error-boundary p {
+  margin-bottom: 16px;
+  color: var(--text-secondary);
+}

@@ -22,11 +22,21 @@ A modern, beginner-friendly social media web app built with **React.js**, **Vite
 ## Screenshots
 
 
-- **Home Feed (Light & Dark Mode)**: ``
+**Home Feed (Light Mode)**
 
-- **User Profile Page**: ``
-- **Post Details & Delete Modal**: ``
+<img width="700" alt="MiniSocial home feed" src="https://github.com/user-attachments/assets/c3fd379d-d68f-42be-a3f8-75708accd04d" />
 
+**Dark Mode**
+
+<img width="700" alt="MiniSocial dark mode" src="https://github.com/user-attachments/assets/7a1fd689-372f-4a99-b0b5-e3644e231971" />
+
+**User Profile Page**
+
+<img width="700" alt="MiniSocial profile page" src="https://github.com/user-attachments/assets/aed4bc71-cd43-4192-856a-67ed02a83a76" />
+
+**Post Details**
+
+<img width="700" alt="MiniSocial post details" src="https://github.com/user-attachments/assets/6571a071-61d7-4d69-9913-844b7acc948b" />
 ---
 
 ## How to Run Locally
